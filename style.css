@@ -175,8 +175,18 @@ hr {
   margin-bottom: 30px;
 }
 
+.project-text-only {
+  grid-template-columns: 1fr;
+}
+
 .project-copy {
   min-width: 0;
+}
+
+.project-meta {
+  margin: -4px 0 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
 }
 
 .project-media-placeholder {
