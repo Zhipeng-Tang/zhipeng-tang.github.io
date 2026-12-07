@@ -60,6 +60,33 @@
       <section id="news">
         <h2>News</h2>
         <div class="news-item">
+          <p class="news-title"><strong>RoboCasa-Mem Released</strong></p>
+          <p>
+            <a href="https://arxiv.org/pdf/2611.06475">RoboCasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation</a>
+            is released.
+            <a href="https://modelscope.cn/datasets/ouhebai/RoboCasa-Mem">Dataset</a>,
+            <a href="https://github.com/SiHhangChen/RoboCasa-Mem">Code</a>, and
+            <a href="https://sihhangchen.github.io/RoboCasa-Mem/">Project Page</a>.
+          </p>
+        </div>
+        <div class="news-item">
+          <p class="news-title"><strong>MFM-VLA Released</strong></p>
+          <p>
+            <a href="https://arxiv.org/pdf/2611.31452">Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models</a>
+            is released.
+            <a href="https://arxiv.org/pdf/2611.31452">Paper</a>,
+            <a href="https://tom-zgt.github.io/MFM-VLA/">Project Page</a>, and
+            <a href="https://github.com/Tom-zgt/MFM-VLA">Code</a>.
+          </p>
+        </div>
+        <div class="news-item">
+          <p class="news-title"><strong>EcoVLA Released</strong></p>
+          <p>
+            Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models
+            is released. <a href="https://github.com/Echo-hyt/Ecovla">Code</a>.
+          </p>
+        </div>
+        <div class="news-item">
           <p class="news-title"><strong>LabDex Released</strong></p>
           <p>
             <a href="https://arxiv.org/pdf/2608.18618">LabDex: A Hierarchical Benchmark for Dexterous Manipulation in Laboratories</a>
@@ -80,7 +107,7 @@
           <p class="news-title"><strong>ICML 2026, Spotlight</strong></p>
           <p>
             <a href="https://arxiv.org/pdf/2602.00780v1">Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models</a>
-            is accepted as a spotlight paper. Code is coming soon!
+            is accepted as a spotlight paper.
           </p>
         </div>
         <div class="news-item">
@@ -361,6 +388,55 @@
             </div>
           </div>
         </article>
+
+        <article class="project project-text-only">
+          <div class="project-copy">
+            <h3>RoboCasa-Mem: Memory Benchmark for Long-Horizon Mobile Manipulation</h3>
+            <ul>
+              <li>
+                RoboCasa-Mem benchmarks five types of environment and process memory across
+                nine simulated mobile manipulation tasks and provides 1,800 successful demonstrations.
+              </li>
+              <li>
+                Behavior-conditioned evaluation uses the robot’s earlier actions to determine what
+                counts as success when a task has multiple valid execution paths.
+              </li>
+              <li>
+                HMAP combines a structured memory planner with a 3D-aware VLA controller,
+                improving average task success from 16.2% to 24.2% over &pi;<sub>0.5</sub> across the nine simulated tasks.
+              </li>
+            </ul>
+          </div>
+          <div class="project-videos project-video-stack">
+            <div>
+              <div class="video-card">
+                <video playsinline preload="metadata">
+                  <source src="assets/images/robocasa-mem/put-back-cup.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play" type="button" aria-label="Play RoboCasa-Mem PutBackCup demo">&#9658;</button>
+              </div>
+              <p class="media-caption">PutBackCup</p>
+            </div>
+            <div>
+              <div class="video-card">
+                <video playsinline preload="metadata">
+                  <source src="assets/images/robocasa-mem/can-recall.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play" type="button" aria-label="Play RoboCasa-Mem CanRecall demo">&#9658;</button>
+              </div>
+              <p class="media-caption">CanRecall</p>
+            </div>
+            <div>
+              <div class="video-card">
+                <video playsinline preload="metadata">
+                  <source src="assets/images/robocasa-mem/drawer-search.mp4" type="video/mp4" />
+                </video>
+                <button class="video-play" type="button" aria-label="Play RoboCasa-Mem DrawerSearch demo">&#9658;</button>
+              </div>
+              <p class="media-caption">DrawerSearch</p>
+            </div>
+          </div>
+        </article>
       </section>
 
       <hr />
@@ -531,6 +607,46 @@
         </article>
 
         <h3>Preprint</h3>
+        <article class="publication">
+          <div class="pub-copy">
+            <p class="pub-index">P4.</p>
+            <h5>SceneQuery: Target-Queried Scene Memory for Visuospatial Video Generation</h5>
+            <p class="authors">
+              Xinrui Lin, Sha Zhang, <strong>Zhipeng Tang</strong>, Jiajun Deng, Yanyong Zhang.
+            </p>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-copy">
+            <p class="pub-index">P3.</p>
+            <h5>
+              <a href="https://arxiv.org/pdf/2611.31452">
+                Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models
+              </a>
+            </h5>
+            <p class="authors">
+              Guangting Zheng, Shaoxuan Wang, Yu Yuan, <strong>Zhipeng Tang</strong>,
+              Jiajun Deng, Yanyong Zhang.
+            </p>
+          </div>
+        </article>
+
+        <article class="publication">
+          <div class="pub-copy">
+            <p class="pub-index">P2.</p>
+            <h5>
+              <a href="https://arxiv.org/pdf/2611.06475">
+                RoboCasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation
+              </a>
+            </h5>
+            <p class="authors">
+              Sihang Chen, Chen Ye, Wei Chen, Xiaohan Lei, <strong>Zhipeng Tang</strong>,
+              Sha Zhang, Yuan Zhang, Zixuan Chen, Jiajun Deng, Houqiang Li, Yanyong Zhang.
+            </p>
+          </div>
+        </article>
+
         <article class="publication">
           <div class="pub-copy">
             <p class="pub-index">P1.</p>

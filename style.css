@@ -347,6 +347,10 @@ hr {
   min-width: 0;
 }
 
+.pub-copy:only-child {
+  grid-column: 1 / -1;
+}
+
 .pub-index {
   display: inline;
   margin: 0 6px 0 0;
